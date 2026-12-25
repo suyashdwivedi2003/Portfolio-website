@@ -8,6 +8,7 @@ import {
   Upload,
   X,
 } from 'lucide-react'
+import heroPortrait from './assets/hero.jpeg'
 import './App.css'
 
 const projects = [
@@ -73,7 +74,7 @@ const responsibilities = [
 ]
 
 function App() {
-  const [portrait, setPortrait] = useState('')
+  const [portrait, setPortrait] = useState(heroPortrait)
   const [filter, setFilter] = useState('All')
   const [menuOpen, setMenuOpen] = useState(false)
   const lightningRef = useRef(null)
@@ -267,7 +268,7 @@ function App() {
               <div className="portrait-meta"><span>PROFILE / 001</span><span>SW · IN</span></div>
               <div className={portrait ? 'portrait-image has-image' : 'portrait-image'}>
                 {portrait
-                  ? <img src={portrait} alt="Your uploaded portrait" />
+                  ? <img src={portrait} alt="Portrait of Suyash Dwivedi" />
                   : <div className="portrait-placeholder"><span>SD</span><i>PORTRAIT<br />PENDING</i></div>}
               </div>
               <label className="portrait-upload">
